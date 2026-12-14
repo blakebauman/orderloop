@@ -16,13 +16,13 @@
     "@a2a-js/sdk": "1.3.0",
     "@ai-sdk/provider": "catalog:",
     "@cloudflare/ai-chat": "catalog:",
-    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/server": "2.5.0",
     "@orderloop/core": "workspace:*",
     "@orderloop/db": "workspace:*",
     "agents": "catalog:",
     "ai": "catalog:",
     "drizzle-orm": "catalog:",
-    "postal-mime": "^4.0.8",
+    "postal-mime": "^4.2.1",
     "zod": "catalog:"
   },
   "devDependencies": {
